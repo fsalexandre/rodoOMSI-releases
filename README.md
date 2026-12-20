@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/rodoOMSI-fundo-escuro.svg">
+    <img alt="rodoOMSI" src="./assets/rodoOMSI-fundo-claro.svg" width="660">
+  </picture>
+</p>
+
 # rodoOMSI — releases
 
 Versões do **rodoOMSI**, uma versão própria baseada no [openOMSI](https://github.com/openOMSI-org/openOMSI) 0.3.60.
